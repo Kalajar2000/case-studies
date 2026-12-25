@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santiago Correal &middot; AI Engineer &amp; AI Expert for DTC Brands</title>
+<meta name="description" content="Santiago Correal Mantilla. AI engineer and AI expert for DTC brands: AI agents, RAG, n8n and Make automations, AI creative pipelines and reporting dashboards, backed by 5 years of Meta direct-response creative strategy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light;--ink:#111418;--body:#3d4550;--mute:#6b7280;--line:#e6e8ec;
+  --bg:#fff;--soft:#f7f8fa;--accent:#0f766e;--accent-soft:#ecfdf5;--warn-soft:#fffbeb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{color:var(--ink);letter-spacing:-0.02em;margin:0}
+h1{font-size:38px;line-height:1.15;font-weight:700}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--mute);font-weight:700;margin:0 0 20px}
+h3{font-size:22px;font-weight:650;line-height:1.25}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+
+header{border-bottom:1px solid var(--line);padding:56px 0 42px}
+.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);font-weight:700;margin-bottom:14px}
+.lede{font-size:19px;line-height:1.55;max-width:700px;margin:18px 0 0}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:24px;font-size:14px;color:var(--mute)}
+.meta strong{color:var(--ink)}
+.headline-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin-top:32px}
+.num{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--soft);display:flex;flex-direction:column;justify-content:flex-start;min-width:0;overflow:hidden}
+.num .v{font-size:clamp(19px,2.05vw,28px);font-weight:700;color:var(--ink);letter-spacing:-0.03em;line-height:1.14;overflow-wrap:break-word;word-break:normal;padding-right:18px}
+.num .k{font-size:13px;color:var(--mute);margin-top:7px;overflow-wrap:break-word;padding-right:14px;padding-bottom:6px}
+.pdfbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:26px}
+.pdfbar a{font-weight:650;text-decoration:none}
+.pdfbar span{font-size:13.5px;color:var(--mute)}
+
+nav.jump{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:20}
+nav.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:12px;padding-bottom:12px}
+nav.jump a{font-size:13px;font-weight:600;color:var(--body);text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+nav.jump a:hover{background:var(--soft);border-color:var(--line)}
+
+section{padding:54px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+
+.case{border:1px solid var(--line);border-radius:16px;margin-bottom:26px;background:#fff;overflow:hidden}
+.case.flag{border-color:#bfe3dd}
+.case-head{padding:26px 26px 0}
+.case.flag .case-head{background:linear-gradient(180deg,var(--accent-soft) 0%,#fff 140px)}
+.case-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:8px}
+.cat{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.role{font-size:12.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;font-weight:600;margin-bottom:10px}
+.case-body{padding:0 26px 8px;max-width:820px}
+.stats{display:flex;gap:24px;flex-wrap:wrap;margin:6px 26px 20px;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat .v{font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-0.02em}
+.stat .k{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.mech{background:var(--soft);border-left:3px solid var(--accent);padding:14px 16px;border-radius:0 8px 8px 0;margin:0 26px 22px;font-size:15px;max-width:820px}
+.mech b{color:var(--ink)}
+
+.media{display:grid;gap:14px;padding:0 26px 22px;align-items:start}
+.media.two{grid-template-columns:1fr 1fr}
+.media.three{grid-template-columns:repeat(3,1fr)}
+.m{background:#eef1f4;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.m img,.m video{display:block;width:100%;height:auto;background:#eef1f4}
+.m .cap{font-size:12px;color:var(--mute);padding:9px 13px;background:#fff;border-top:1px solid var(--line);line-height:1.45}
+.m .tag{position:absolute;top:10px;left:10px;background:rgba(17,20,24,.82);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
+.mwrap{position:relative}
+@media(max-width:860px){.media.two,.media.three{grid-template-columns:1fr}h1{font-size:30px}}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.chart-box{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;height:290px;position:relative}
+.chart-cap{font-size:13px;color:var(--mute);margin-top:12px}
+ol.process{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.process li{position:relative;padding-left:44px;margin-bottom:18px}
+ol.process li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+ol.process b{color:var(--ink)}
+.scope{border:1px solid #fde68a;background:var(--warn-soft);border-radius:12px;padding:18px 20px;color:#78350f;font-size:15px}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.idrow{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.headshot{width:84px;height:84px;border-radius:999px;object-fit:cover;object-position:center 22%;border:1px solid var(--line);flex:none}
+.name{font-size:21px;font-weight:700;color:var(--ink);letter-spacing:-0.02em;line-height:1.2}
+.certrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.cert{font-size:12.5px;font-weight:650;border:1px solid #bfe3dd;background:var(--accent-soft);color:#0f766e;border-radius:999px;padding:5px 12px}
+@media(max-width:860px){.headshot{width:64px;height:64px}.name{font-size:18px}}
+
+/* clickable benchmark tiles */
+a.num{display:block;text-decoration:none;color:inherit;position:relative;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+a.num:hover{transform:translateY(-3px);border-color:#bfe3dd;box-shadow:0 8px 22px rgba(15,118,110,.10)}
+a.num:hover .v{color:var(--accent)}
+a.num:after{content:"\2192";position:absolute;right:14px;bottom:12px;font-size:14px;color:#ccd3da;transition:color .15s ease,transform .15s ease}
+a.num:hover:after{color:var(--accent);transform:translateX(3px)}
+.num .v.long{font-size:clamp(17px,1.55vw,21px);letter-spacing:-0.02em;line-height:1.2}
+.num .sub{font-size:11.5px;color:#9aa3ae;margin-top:7px;letter-spacing:.03em;text-transform:uppercase;font-weight:650}
+
+/* markets */
+.markets{margin-top:30px;border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:var(--soft)}
+.markets h4{margin:0 0 4px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.markets .msub{font-size:13.5px;color:var(--mute);margin:0 0 14px}
+.mrow{display:flex;flex-wrap:wrap;gap:8px}
+.mkt{font-size:13px;font-weight:600;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:var(--ink);display:inline-flex;align-items:center;gap:7px}
+.mkt .flag{font-size:15px;line-height:1}
+.mkt.core{border-color:#bfe3dd;background:var(--accent-soft);color:#0f766e}
+
+/* background timeline */
+.tl{position:relative;padding-left:26px;margin:0}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--accent) 0%,var(--line) 100%)}
+.tl .item{position:relative;margin-bottom:22px}
+.tl .item:last-child{margin-bottom:0}
+.tl .item:before{content:"";position:absolute;left:-24px;top:7px;width:10px;height:10px;border-radius:999px;background:#fff;border:2px solid var(--accent)}
+.tl .lab{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.tl .hl{font-size:17px;font-weight:680;color:var(--ink);letter-spacing:-0.01em;line-height:1.35;margin-bottom:5px}
+.tl p{margin:0;font-size:15px}
+.bgnote{border:1px solid #bfe3dd;background:var(--accent-soft);border-radius:12px;padding:16px 18px;font-size:14.5px;color:#0f5f59;margin-top:4px}
+.bgnote b{color:#0b4a45}
+.chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--body);background:#fff}
+.cta{background:var(--ink);color:#fff;border-radius:16px;padding:34px}
+.cta h3{color:#fff;font-size:24px}
+.cta p{color:#c8ced6;margin-top:10px}
+.cta .btn{display:inline-block;margin-top:18px;background:#fff;color:var(--ink);font-weight:650;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:10px}
+.cta .alt{color:#9aa3ae;font-size:14px;margin-top:14px}
+footer{padding:34px 0;color:var(--mute);font-size:13px}
+
+
+:root{--ink:#0b0f14;--body:#3a4350;--mute:#6b7380;--line:#e7e9ee;--soft:#f6f7f9;--accent:#0f766e;--accent-soft:#e8f6f3;--shadow:0 1px 2px rgba(16,24,40,.04),0 6px 20px rgba(16,24,40,.06)}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:#fbfbfc;font-feature-settings:"cv11","ss01"}
+h1{font-size:46px;font-weight:800;letter-spacing:-0.035em;line-height:1.06}
+@media(max-width:860px){h1{font-size:32px}}
+header{background:radial-gradient(1200px 400px at 85% -10%,#e3f5f1 0%,rgba(255,255,255,0) 60%),#fff}
+section{border-bottom:none}
+h2{display:flex;align-items:center;gap:12px;color:var(--ink);font-size:12px;letter-spacing:.12em}
+h2:before{content:"";width:22px;height:2px;background:var(--accent);border-radius:2px}
+.case{border-radius:20px;border-color:var(--line);box-shadow:var(--shadow);margin-bottom:30px}
+.case.flag{border-color:#cfe9e3}
+.case.flag .case-head{background:linear-gradient(180deg,#eef8f5 0%,#fff 150px)}
+.stats{gap:12px;border:none;padding:0;margin:8px 26px 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.stat{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat .v{font-size:20px;font-weight:750}
+.stat .k{font-size:10.5px;line-height:1.35;margin-top:3px}
+.mech{border-left:none;background:linear-gradient(90deg,var(--accent-soft),#fff);border:1px solid #d5ece6;border-radius:12px}
+.m{border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.m .tag{backdrop-filter:blur(6px);background:rgba(11,15,20,.72);font-size:10px;padding:4px 9px}
+/* chips */
+.cat{background:#fff;border:1px solid #cfe9e3;color:var(--accent);padding:5px 11px;font-size:10.5px;display:inline-flex;align-items:center;gap:6px}
+.cat:before{content:"";width:6px;height:6px;border-radius:999px;background:var(--accent)}
+.cert,.chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:7px 12px;font-size:12.5px;font-weight:600;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.cert:before,.chip:before{content:"";width:16px;height:16px;border-radius:5px;flex:none;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.chip:before{background:var(--soft);border:1px solid var(--line)}
+.mkt{border-radius:10px;padding:7px 12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.num{background:#fff;border-radius:14px;box-shadow:var(--shadow);border-color:var(--line);position:relative}
+.num:before{content:"";position:absolute;left:18px;top:0;width:28px;height:3px;border-radius:0 0 3px 3px;background:var(--accent)}
+nav.jump{background:rgba(251,251,252,.88)}
+nav.jump a{border:1px solid var(--line);background:#fff;font-size:12.5px}
+nav.jump a:hover{border-color:var(--accent);color:var(--accent);background:#fff}
+.pdfbar{background:#fff;box-shadow:var(--shadow)}
+.tl .item:before{background:var(--accent);border-color:#fff;box-shadow:0 0 0 3px #cfe9e3}
+/* channel cards v2 */
+.chgrid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:0 0 18px}
+.ch2{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.ch2:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
+.ic2{width:46px;height:46px;flex:none;border-radius:13px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--c) 10%,#fff);border:1px solid color-mix(in srgb,var(--c) 22%,#fff)}
+.ic2 svg{width:24px;height:24px}
+.ic2 .mono{width:30px;height:30px;border-radius:8px;color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:-.02em}
+.ch2 .t{font-size:15.5px;font-weight:700;color:var(--ink);line-height:1.3}
+.ch2 .y{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c);background:color-mix(in srgb,var(--c) 9%,#fff);border-radius:6px;padding:2px 7px;margin:6px 0 8px}
+.ch2 p{font-size:13.5px;margin:0;line-height:1.5}
+.stack{border:1px solid var(--line);background:#fff;border-radius:16px;padding:18px 20px;margin:0 0 34px;box-shadow:var(--shadow)}
+.stack-h{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.stack-row{display:flex;flex-wrap:wrap;gap:8px}
+.tool{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.tool svg{width:15px;height:15px}
+.tool .dot{width:9px;height:9px;border-radius:999px;background:var(--accent)}
+
+
+.brand-ugc{margin:20px 26px 26px}
+.brand-ugc summary{cursor:pointer;font-weight:650;padding:12px 0;color:var(--accent)}
+.brand-ugc .media{padding:12px 0 0}
+.brand-ugc video{aspect-ratio:9/16;object-fit:cover;background:#111}
+@media(max-width:600px){.brand-ugc{margin:16px}}
+
+
+  .bigclaim{display:flex;gap:22px;align-items:center;flex-wrap:wrap;border-radius:16px;padding:26px 28px;background:var(--ink);color:#fff;margin:0 0 26px}
+  .bigclaim .v{font-size:clamp(34px,5vw,52px);font-weight:750;letter-spacing:-0.03em;line-height:1}
+  .bigclaim .k{font-size:15.5px;color:#c8ced6;max-width:560px;line-height:1.5}
+  .bigclaim .k b{color:#fff}
+  .chgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0 0 34px}
+  .ch{border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;background:#fff;position:relative;overflow:hidden}
+  .ch:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--c,var(--accent))}
+  .ch .ic{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#fff;background:var(--c,var(--accent));margin-bottom:12px}
+  .ch .t{font-size:16px;font-weight:700;color:var(--ink);line-height:1.3}
+  .ch .y{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:3px 0 8px}
+  .ch p{font-size:13.5px;margin:0;line-height:1.5}
+  .yrbar{height:6px;border-radius:999px;background:var(--soft);margin-top:12px;overflow:hidden}
+  .yrbar i{display:block;height:100%;background:var(--c,var(--accent));border-radius:999px}
+  
+
+  .founder{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin:0 0 30px}
+  @media(max-width:860px){.founder{grid-template-columns:1fr}}
+  .fcard{border-radius:16px;padding:24px 24px 20px;border:1px solid var(--line);background:#fff}
+  .fcard.dark{background:linear-gradient(135deg,#0b1f1d 0%,#0f766e 140%);color:#d6efe9;border:none}
+  .fcard.dark h4{color:#fff}
+  .fcard h4{margin:0 0 8px;font-size:19px;color:var(--ink);letter-spacing:-0.01em}
+  .fcard .eyb{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+  .fcard.dark .eyb{color:#7fe0d0}
+  .fcard p{font-size:14.5px;margin:0 0 10px}
+  .objs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .objs span{font-size:12.5px;font-weight:650;border-radius:999px;padding:5px 12px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.22)}
+  .pill3{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+  .pill3 div{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:650;color:var(--ink)}
+  .pill3 b{width:30px;height:30px;border-radius:9px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+  .logoband{background:#0d1117;border-radius:18px;padding:26px 0 22px;margin:0 0 18px;overflow:hidden;position:relative}
+  .logoband .lbh{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;padding:0 26px 18px;color:#9aa3ae;font-size:13px}
+  .logoband .lbh b{color:#fff;font-size:16px}
+  .logoband:before,.logoband:after{content:"";position:absolute;top:0;bottom:0;width:70px;z-index:2;pointer-events:none}
+  .logoband:before{left:0;background:linear-gradient(90deg,#0d1117,transparent)}
+  .logoband:after{right:0;background:linear-gradient(270deg,#0d1117,transparent)}
+  .lbtrack{display:flex;gap:30px;align-items:center;width:max-content;animation:lbscroll 48s linear infinite}
+  .logoband:hover .lbtrack{animation-play-state:paused}
+  .lbtrack img{height:92px;width:auto;max-width:190px;object-fit:contain;opacity:.92;margin:-14px 0}
+  .lbtrack img.dk{filter:brightness(0) invert(1)}
+  @keyframes lbscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.lbtrack{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding:0 20px}}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:0 0 30px}
+  .qt{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;display:flex;flex-direction:column}
+  .qt .st{color:#f5a623;font-size:13px;letter-spacing:2px;margin-bottom:8px}
+  .qt p{font-size:14px;margin:0 0 14px;color:var(--body);flex:1}
+  .qt .who{display:flex;gap:10px;align-items:center}
+  .qt .av{width:34px;height:34px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+  .qt .nm{font-size:13px;font-weight:700;color:var(--ink);line-height:1.2}
+  .qt .rl{font-size:12px;color:var(--mute)}
+  .qt .src{font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-top:12px}
+  
+
+.logowall{background:#0d1117;border-radius:18px;padding:24px 22px 18px;margin:26px 0 8px}
+.logowall .lbh{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;padding:0 4px 16px;color:#9aa3ae;font-size:13px}
+.logowall .lbh b{color:#fff;font-size:16px}
+.logogrid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 12px;align-items:stretch}
+.logogrid figure{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:#11161d;border:1px solid #1f2630;border-radius:12px;padding:4px 8px 8px;overflow:hidden}
+.logogrid img{height:168px;width:168px;max-width:none;object-fit:contain;display:block;margin:-30px 0 -34px}
+.logogrid img.dk{filter:brightness(0) invert(1)}
+.logogrid figcaption{color:#c9d1d9;font-size:12px;text-align:center;line-height:1.3;position:relative;z-index:1}
+.logowall .lbnote{color:#9aa3ae;font-size:12.5px;padding:14px 4px 0;line-height:1.5}
+@media(max-width:860px){.logogrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:420px){.logogrid{grid-template-columns:repeat(2,1fr)}}
+.presswrap{margin-top:26px}
+.press{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:0;border:1px solid #cfe9e3;border-radius:20px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.press-img{display:flex;align-items:center;justify-content:center;background:#0a2540;padding:18px}
+.press-img img{display:block;width:100%;height:auto;object-fit:contain;border-radius:12px}
+.press-txt{padding:26px 28px}
+.peyebrow{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.press h3{margin:0 0 8px;font-size:22px;line-height:1.25}
+.press h3 a{color:var(--ink);text-decoration:none}
+.pmeta{font-size:13px;color:var(--mute);margin-bottom:12px}
+.press p{font-size:15px;margin:0 0 16px}
+.pbtn{display:inline-block;font-size:14px;font-weight:650;text-decoration:none;background:var(--accent);color:#fff;border-radius:10px;padding:10px 16px}
+@media(max-width:860px){.press{grid-template-columns:1fr}.press-img img{height:auto}.press-txt{padding:22px 20px}.press h3{font-size:19px}}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 26px}
+.dual>div{border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:#fff;box-shadow:var(--shadow)}
+.dual .t{font-weight:700;color:var(--ink);margin-bottom:6px}
+.dual p{margin:0;font-size:14.5px}
+@media(max-width:860px){.dual{grid-template-columns:1fr}}
+.subh{margin:34px 0 16px;font-size:20px}
+.minigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px}
+.mini{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.mini>img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#eef1f4}
+.mini-b{padding:14px 16px 16px}
+.mini .t{font-weight:700;color:var(--ink);margin-bottom:4px}
+.mini p{font-size:13.5px;margin:0 0 10px}
+.mini .creds{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:860px){.minigrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.minigrid{grid-template-columns:1fr}}
+
+/* ai page additions */
+.stackgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.stackgrid .sg{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;box-shadow:var(--shadow)}
+.stackgrid h4{margin:0 0 10px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.stackgrid .creds{margin-top:0}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:15px}
+.cta .btn + .btn{margin-left:10px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin:-8px 0 30px}
+.links a{font-size:13.5px;font-weight:650;text-decoration:none;border:1px solid #cfe9e3;background:var(--accent-soft);border-radius:10px;padding:8px 14px}
+.case video{background:#0f1115}
+@media(max-width:600px){.cta{padding:26px 20px}.cta .btn + .btn{margin-left:0;margin-top:10px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="idrow">
+      <img class="headshot" src="assets/santiago-correal.jpg" alt="Santiago Correal Mantilla">
+      <div>
+        <div class="eyebrow" style="margin-bottom:4px">AI Engineer &middot; AI Expert &middot; DTC Creative Strategist &middot; Barcelona</div>
+        <div class="name">Santiago Correal Mantilla</div>
+      </div>
+    </div>
+    <h1>I build the AI systems<br>DTC brands run on.</h1>
+    <p class="lede">AI agents, RAG assistants, n8n and Make automations, AI creative pipelines and reporting dashboards. I build them for DTC brands, and I know what they have to move, because I have spent 5 years writing the Meta direct-response creative those brands scale on.</p>
+    <p class="lede" style="font-size:17px"><b>Most AI builders have never read an ad account. Most creative strategists can't ship the tool.</b> I do both: I brief creative on an account spending roughly $4.2M a month on Meta, and I build the agents and automations that produce, check and report on that creative.</p>
+    <div class="meta">
+      <span><strong>Native</strong> English &amp; Spanish &middot; fluent Italian</span>
+      <span><strong>Based in</strong> Barcelona (CET), with US-friendly overlap</span>
+    </div>
+    <div class="certrow">
+      <span class="cert">Meta Blueprint certified</span>
+      <span class="cert">Evolve certified</span>
+      <span class="cert">Ad Creative Academy certified</span>
+      <span class="cert">Creative Milkshake certified</span>
+    </div>
+    <div class="headline-nums">
+      <a class="num" href="#creative"><div class="v">$4.2M / mo</div><div class="k">Meta spend on the sea moss account I brief creative for</div></a>
+      <a class="num" href="#exit"><div class="v">20+ brands</div><div class="k">DTC and consumer brands served by Avalanche AI, the AI marketing agency I built and sold in 2025</div></a>
+      <a class="num" href="#enterprise"><div class="v">500+</div><div class="k">people I ran enterprise AI adoption for across client marketing and commercial departments</div></a>
+      <a class="num" href="#agents"><div class="v">976 stores</div><div class="k">Polish supermarket chain whose support ran on a RAG assistant I built</div></a>
+      <a class="num" href="#automation"><div class="v long">Inbox triage cut by half+</div><div class="k">with an email automation that drafts replies and waits for a one-click human approval</div></a>
+      <a class="num" href="#creative"><div class="v">$200M / yr</div><div class="k">DTC portfolio I manage creative on day to day (Wholesome Goods)</div></a>
+      <a class="num" href="#creative"><div class="v long">$500K&rarr;$750K / mo</div><div class="k">Meta spend scaled on one 8-figure supplement brand</div></a>
+      <a class="num" href="#data"><div class="v">Daily</div><div class="k">refresh on the Lumeo ads lab and scorecards I built for creative reporting</div></a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" id="logos">
+  <div class="logowall">
+    <div class="lbh"><b>Companies I have worked with through NexxAI, Avalanche AI and my own ventures</b><span>Enterprise, DTC and education &middot; 17 logos</span></div>
+    <div class="logogrid"><figure><img loading="lazy" src="assets/logos/johnson-johnson.svg" alt="Johnson &amp; Johnson"><figcaption>Johnson &amp; Johnson</figcaption></figure><figure><img loading="lazy" src="assets/logos/novartis.svg" alt="Novartis"><figcaption>Novartis</figcaption></figure><figure><img loading="lazy" src="assets/logos/roche.svg" alt="Roche"><figcaption>Roche</figcaption></figure><figure><img loading="lazy" src="assets/logos/lgt.svg" alt="LGT"><figcaption>LGT</figcaption></figure><figure><img loading="lazy" src="assets/logos/exxonmobil.svg" alt="ExxonMobil"><figcaption>ExxonMobil</figcaption></figure><figure><img loading="lazy" src="assets/logos/orange.svg" alt="Orange"><figcaption>Orange</figcaption></figure><figure><img loading="lazy" src="assets/logos/raiffeisen.svg" alt="Raiffeisen Bank"><figcaption>Raiffeisen Bank</figcaption></figure><figure><img loading="lazy" src="assets/logos/engel.svg" alt="Engel"><figcaption>Engel</figcaption></figure><figure><img loading="lazy" src="assets/logos/nvidia.svg" alt="NVIDIA"><figcaption>NVIDIA</figcaption></figure><figure><img loading="lazy" src="assets/logos/wholesome-goods.svg" alt="Wholesome Goods"><figcaption>Wholesome Goods</figcaption></figure><figure><img loading="lazy" src="assets/logos/fk-brands.svg" alt="FK Brands"><figcaption>FK Brands</figcaption></figure><figure><img loading="lazy" src="assets/logos/steady-ecom.svg" alt="Steady Ecom"><figcaption>Steady Ecom</figcaption></figure><figure><img loading="lazy" src="assets/logos/chambre-commerce.svg" alt="CCI France Espagne"><figcaption>CCI France Espagne</figcaption></figure><figure><img loading="lazy" src="assets/logos/interchina.svg" alt="InterChina"><figcaption>InterChina</figcaption></figure><figure><img loading="lazy" src="assets/logos/bluesoft.svg" alt="Bluesoft"><figcaption>Bluesoft</figcaption></figure><figure><img loading="lazy" src="assets/logos/universidad-de-boyaca.svg" alt="Universidad de Boyac&aacute;"><figcaption>Universidad de Boyac&aacute;</figcaption></figure><figure><img loading="lazy" src="assets/logos/esade.svg" alt="ESADE" class="dk"><figcaption>ESADE</figcaption></figure></div>
+    <div class="lbnote">Enterprise AI adoption clients include Johnson &amp; Johnson, Novartis, LGT Bank, Orange and the Government of Catalonia. DTC work includes Wholesome Goods and its brand portfolio, Steady Ecom, and the sea moss brand I brief creative for today.</div>
+  </div>
+</div>
+
+<nav class="jump"><div class="wrap">
+  <a href="#logos">Companies</a>
+  <a href="#exit">Exit &amp; press</a>
+  <a href="#build">What I build</a>
+  <a href="#creative">Creative strategy</a>
+  <a href="#agents">Agents &amp; RAG</a>
+  <a href="#automation">Automations</a>
+  <a href="#creative-ai">AI creative</a>
+  <a href="#data">Data &amp; dashboards</a>
+  <a href="#enterprise">Enterprise AI</a>
+  <a href="#stack">Stack</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="exit" class="presswrap">
+  <div class="press">
+    <a class="press-img" href="https://www.wholesomegoods.com/wholesome-goods-acquires-avalanche-ai-to-power-e-commerce-innovation/" target="_blank" rel="noopener"><img loading="lazy" src="assets/wholesome-goods-avalanche-ai.jpg" alt="Wholesome Goods and Avalanche AI acquisition announcement image"></a>
+    <div class="press-txt">
+      <div class="peyebrow">Exit &middot; press release</div>
+      <h3><a href="https://www.wholesomegoods.com/wholesome-goods-acquires-avalanche-ai-to-power-e-commerce-innovation/" target="_blank" rel="noopener">Wholesome Goods Acquires Avalanche AI to Power E-Commerce Innovation</a></h3>
+      <div class="pmeta">Wholesome Goods Press Room &middot; News &middot; June 17, 2025 &middot; Clearwater, FL</div>
+      <p>Wholesome Goods, a US DTC group running around $200M a year, announced its acquisition of Avalanche AI, the Barcelona-based performance marketing and operational intelligence company I founded. The release describes the creative engine I built: it analyzes top-performing content and applies AIDA structures, and it ships with an AI ad copy generator and a landing page builder built around proven DTC layouts. It also covers the operational intelligence side, a custom ChatGPT model in Retool that pulls repurchase rate, customer lifetime value and units sold on demand.</p>
+      <a class="pbtn" href="https://www.wholesomegoods.com/wholesome-goods-acquires-avalanche-ai-to-power-e-commerce-innovation/" target="_blank" rel="noopener">Read the acquisition announcement &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section id="build">
+  <h2>What I build for DTC brands</h2>
+  <div class="chgrid2"><div class="ch2" style="--c:#0f766e"><div class="ic2"><span class="mono" style="background:#0f766e">AG</span></div><div><div class="t">AI agents and RAG assistants</div><p>CRM agents, support assistants grounded in a company's own documents, and transcription systems people can query.</p></div></div><div class="ch2" style="--c:#0f766e"><div class="ic2"><span class="mono" style="background:#0f766e">AU</span></div><div><div class="t">n8n and Make automations</div><p>Sales call analysis, email drafting with human approval, inbox and calendar handling, order management.</p></div></div><div class="ch2" style="--c:#0f766e"><div class="ic2"><span class="mono" style="background:#0f766e">CR</span></div><div><div class="t">AI ad creative pipelines</div><p>Product image variants, product videos, talking-head avatar reels and AI product photography, generated and published on a schedule.</p></div></div><div class="ch2" style="--c:#0f766e"><div class="ic2"><span class="mono" style="background:#0f766e">DA</span></div><div><div class="t">Reporting and dashboards</div><p>Ad lab logs and daily scorecards that show which concepts won, how long they lasted and what to test next.</p></div></div><div class="ch2" style="--c:#0f766e"><div class="ic2"><span class="mono" style="background:#0f766e">CC</span></div><div><div class="t">Claude Code and agentic workflows</div><p>Reusable Claude skills for research, briefs and QC, plus scheduled runs that refresh reports without anyone touching them.</p></div></div><div class="ch2" style="--c:#0f766e"><div class="ic2"><span class="mono" style="background:#0f766e">EN</span></div><div><div class="t">Enterprise AI adoption</div><p>Use-case discovery, workshops and rollout for marketing and commercial departments at large companies.</p></div></div></div>
+</section>
+
+<section id="creative">
+  <h2>Creative strategy case studies: the direct-response record behind the AI</h2>
+  <p style="max-width:820px">I am an AI engineer who has spent 5 years inside Meta ad accounts. Every AI system I build for a brand gets judged the same way an ad does: did ROAS, CVR, CAC, AOV or margin move. These are the accounts and creatives that record comes from.</p>
+  <div class="dual">
+    <div><div class="t">What the ad account taught me</div><p>Hooks, awareness stages, creative testing cadence, and how CVR, AOV, CAC, ROAS and margin decide whether a concept scales. On the sea moss account only 1 to 3 in 100 new ads reach winner status, so volume without a testing system is wasted spend.</p></div>
+    <div><div class="t">What I build with it</div><p>Winners boards and daily scorecards that rank creatives against the CAC target, Claude skills that turn winning patterns into briefs, compliance checks before launch, and AI image, video and avatar pipelines that produce the variations those tests need.</p></div>
+  </div>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>Sea moss brand: gel and electrolytes</h3><span class="cat">Current account &middot; $4M+ / mo</span></div>
+    <div class="role">Creative Strategist &middot; since Oct 2026</div>
+  </div>
+  <div class="case-body"><p>The biggest account I work on: roughly <b>$4.2M a month</b> on Meta across all ads, with about <b>49,500 attributed orders</b> in the 30 days to 29 Oct 2026. A US wellness brand selling sea moss gel and an electrolyte line, mostly to women 35+, across 15 customer personas.</p>
+    <p>I own the briefs for two new product lines, Recovery and Sleep (creator briefs plus static jobs of 5 to 10 ads each). I built the ads review, the persona guide and a winners board that reads the top 50 creatives by spend against the account's CAC target. About 80% of what I brief iterates on proven account winners, about 20% is new concepts. That winners board is the kind of reporting I now automate with Claude Code and scheduled runs.</p></div>
+  <div class="stats"><div class="stat"><div class="v">$4.2M</div><div class="k">Meta spend / 30 days (account)</div></div><div class="stat"><div class="v">49.5K</div><div class="k">Attributed orders / 30 days</div></div><div class="stat"><div class="v">$75</div><div class="k">Target CAC (gel)</div></div><div class="stat"><div class="v">1-3 in 100</div><div class="k">New ads that reach winner status</div></div></div>
+  
+  
+  <div class="media"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/tsm/tsm-ads-manager-30d.jpg" alt="sea moss brand Ads Manager, top 10 campaigns by amount spent, last 30 days"><span class="tag">Ads Manager &middot; last 30 days</span></div><div class="cap">Ads Manager, top 10 campaigns by amount spent, 10 Oct to 8 Nov 2026: from <b>$1.05M</b> and 9,495 purchases on the largest campaign down to $119K. Campaign names and status are blurred; spend, results and cost per purchase are as reported by Meta.</div></div></div><div class="media two"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/tsm/tsm-top-videos-blurred.jpg" alt="Ads Manager top video ads by spend, blurred"><span class="tag">Top video ads by spend</span></div><div class="cap">My biggest video ads on this account (Nov 2025 to Dec 2026): <b>$1.10M</b>, <b>$811K</b> and <b>$697K</b> spent, $94.65 to $107.81 per purchase. Ad names, thumbnails and account blurred.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/tsm/tsm-top-statics-blurred.jpg" alt="Ads Manager top static ads by spend, blurred"><span class="tag">Top static ads by spend</span></div><div class="cap">Top statics: <b>$104.5K</b> spent at $73.36 per purchase, and $25.6K at $89.69.</div></div></div><div class="case-body"><p style="font-size:14px;margin:6px 0 10px"><b>Top account winners, playable</b> (spend over 90 days, 3 Aug to 1 Nov 2026). These are the patterns my briefs are written against.</p></div><div class="media three"><div class="m"><div class="mwrap"><video src="assets/seamoss/sm-01.mp4" poster="assets/seamoss/sm-01.jpg" controls preload="none" playsinline style="aspect-ratio:9/16;object-fit:cover;background:#111"></video><span class="tag">$394K spend</span></div><div class="cap"><b>UGC, eats on camera.</b> &ldquo;What happens if you take it for X days&rdquo; timeline hook, jar in hand from the first second.</div></div><div class="m"><div class="mwrap"><video src="assets/seamoss/sm-02.mp4" poster="assets/seamoss/sm-02.jpg" controls preload="none" playsinline style="aspect-ratio:9/16;object-fit:cover;background:#111"></video><span class="tag">$372K spend</span></div><div class="cap"><b>Creator selfie, 30-day promise.</b> Timeline hook with kinetic captions and picture-in-picture inserts.</div></div><div class="m"><div class="mwrap"><video src="assets/seamoss/sm-03.mp4" poster="assets/seamoss/sm-03.jpg" controls preload="none" playsinline style="aspect-ratio:9/16;object-fit:cover;background:#111"></video><span class="tag">$343K spend</span></div><div class="cap"><b>Live review, skeptic turned buyer.</b> Single-take, two-minute review: tried other brands, this one stuck.</div></div><div class="m"><div class="mwrap"><video src="assets/seamoss/sm-04.mp4" poster="assets/seamoss/sm-04.jpg" controls preload="none" playsinline style="aspect-ratio:9/16;object-fit:cover;background:#111"></video><span class="tag">$307K spend</span></div><div class="cap"><b>Taste test, new flavor.</b> Eating at second zero, then the ingredient story.</div></div><div class="m"><div class="mwrap"><video src="assets/seamoss/sm-05.mp4" poster="assets/seamoss/sm-05.jpg" controls preload="none" playsinline style="aspect-ratio:9/16;object-fit:cover;background:#111"></video><span class="tag">$291K spend</span></div><div class="cap"><b>Flavor lineup, outdoors.</b> Multi-jar lineup in hand, then the first spoon on camera.</div></div><div class="m"><div class="mwrap"><video src="assets/seamoss/sm-06.mp4" poster="assets/seamoss/sm-06.jpg" controls preload="none" playsinline style="aspect-ratio:9/16;object-fit:cover;background:#111"></video><span class="tag">$274K spend</span></div><div class="cap"><b>Friend recommendation.</b> &ldquo;My girlfriend made me buy it&rdquo; first try.</div></div></div>
+</article>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>Gleefull Supplements</h3><span class="cat">Flagship &middot; 8-figure</span></div>
+    <div class="role">Creative Strategist</div>
+  </div>
+  <div class="case-body"><p>Direct-response creative strategy for Gleefull, an eight-figure DTC supplement brand in women's hormone and metabolism support. I own the angle set end to end: awareness and sophistication mapping, hooks and copy written before anything is designed, and statics and UGC video run in parallel against the same angles so the winning message can be separated from the winning format.</p>
+    <p>I scaled the account from roughly $500K to $750K a month in Meta spend without the ROAS falling over, writing inside structure-and-function claim language and FTC and FDA rules from the first draft. The lead angle reframes an identity the buyer already feels, &ldquo;apple shaped&rdquo; to &ldquo;hourglass&rdquo;, and carries it through a day-by-day proof structure.</p></div>
+  <div class="stats"><div class="stat"><div class="v">$500K&rarr;$750K</div><div class="k">Meta spend / mo, scaled by me</div></div><div class="stat"><div class="v">~$7.5M</div><div class="k">Meta spend directed / yr at run rate</div></div><div class="stat"><div class="v">30%+</div><div class="k">Hook rate</div></div><div class="stat"><div class="v">437 days</div><div class="k">Longest-running creative I wrote</div></div></div>
+  <div class="mech"><b>Why it worked:</b> a compliant identity angle beats a claim. It sells the outcome the buyer wants without a disease or weight-loss claim Meta can pull, so the winning creative stays live and keeps compounding while spend scales.</div>
+  
+  <div class="media"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/gleefull-hero.jpg" alt="Gleefull supplement ad creative"></div><div class="cap">Gleefull creative.</div></div></div><div class="media three"><div class="m"><div class="mwrap"><video src="assets/v-gleefull-1.mp4" poster="assets/p-gleefull-1.jpg" controls preload="none" playsinline></video><span class="tag">UGC</span></div><div class="cap">Gleefull UGC video ad.</div></div><div class="m"><div class="mwrap"><video src="assets/v-gleefull-2.mp4" poster="assets/p-gleefull-2.jpg" controls preload="none" playsinline></video><span class="tag">UGC</span></div><div class="cap">Gleefull UGC video ad.</div></div><div class="m"><div class="mwrap"><video src="assets/v-gleefull-3.mp4" poster="assets/p-gleefull-3.jpg" controls preload="none" playsinline></video><span class="tag">UGC</span></div><div class="cap">Gleefull UGC video ad.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Women's supplement brand</h3><span class="cat">Flagship &middot; compliance</span></div>
+    <div class="role">Creative Strategist</div>
+  </div>
+  <div class="case-body"><p>A women's supplement brand in a sensitive niche, where repeated Meta ad-account suspensions limited what could run. From day one I built a compliant, UGC-driven creative system: structured testing, clear angles, and policy-safe messaging that still sold. The brand passed &euro;2.2M in net sales.</p>
+    <p>The same angle set, re-shot and re-run, ended up selling more in the United States than in the European market it was built for. A winning angle is portable, a market is not. Fifty-three campaigns ran across roughly &euro;362K of Meta spend.</p></div>
+  <div class="stats"><div class="stat"><div class="v">&euro;2.2M</div><div class="k">Net sales</div></div><div class="stat"><div class="v">&euro;362K</div><div class="k">Meta spend directed</div></div><div class="stat"><div class="v">1.9&times;</div><div class="k">ROAS (subscription)</div></div><div class="stat"><div class="v">53</div><div class="k">Campaigns</div></div></div>
+  
+  
+  <div class="media"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hero-womens-supplement.jpg" alt="Women's supplement brand ad creative"></div><div class="cap">Women's supplement brand creative.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Lumeo</h3><span class="cat">Current account</span></div>
+    <div class="role">Creative Strategist</div>
+  </div>
+  <div class="case-body"><p>A DTC account running roughly <b>$235K a month</b> on Meta, about a $2.8M a year run rate, at a $73.81 CPA across 3,191 purchases in the last 30 days. I own creative strategy: angles and awareness mapping, hooks and scripts written before anything is produced, briefs for the editors, and the reporting the next round of tests is decided from. The product is a men's sexual-performance gummy, the hardest compliance surface I work on, so the angle carries the promise without stating it.</p>
+    <p>I also built the Lumeo ads lab and daily scorecards (see Data &amp; dashboards), so every concept tested, what won and how long it lasted is logged and refreshed daily.</p></div>
+  <div class="stats"><div class="stat"><div class="v">$235.5K</div><div class="k">Meta spend / 30 days</div></div><div class="stat"><div class="v">~$2.8M / yr</div><div class="k">Account run rate</div></div><div class="stat"><div class="v">3,191</div><div class="k">Purchases / 30 days</div></div><div class="stat"><div class="v">5.49%</div><div class="k">CTR (all)</div></div></div>
+  <div class="mech"><b>Reading the data:</b> the same creative running twice returned 3.91% and 2.09% CTR, a 1.9&times; gap on an identical asset. That is a delivery and placement problem, not a creative one, and separating the two stops a working concept getting killed for the wrong reason.</div>
+  
+  <div class="media three"><div class="m"><div class="mwrap"><video src="assets/adlib/1bc95e9ae7cbe34e70b6d35b69bfc550.mp4" poster="assets/adlib/3a794ec5d6baa700fb093427463d8ed9.jpg" controls preload="none" playsinline></video><span class="tag">Video &middot; $16.4K spend</span></div><div class="cap"><b>Biggest spender:</b> $16,388, 220 purchases at a $74.49 CPA and 5.10% CTR. A claymation cold open asks the question the customer will not type into a search bar.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/adlib/98a929ec442349742771715e51c9ab0c.jpg" alt="Lumeo static ad"><span class="tag">Static &middot; $9.4K spend</span></div><div class="cap"><b>Best ROAS in the top six</b> at 1.28&times;, $73.39 CPA. Negative-space proof: the benefit lands by elimination rather than as a claim Meta can pull.</div></div><div class="m"><div class="mwrap"><video src="assets/ugc/lumeo-06_Longest_91days.mp4" poster="assets/ugc/lumeo-06_Longest_91days.jpg" controls preload="none" playsinline></video><span class="tag">Observed run: 91 days</span></div><div class="cap">Longest-running Lumeo UGC ad I worked on.</div></div></div>
+</article>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>Wholesome Goods: portfolio creative and systems</h3><span class="cat">Acquirer &middot; portfolio</span></div>
+    <div class="role">Creative Strategist &amp; System Builder</div>
+  </div>
+  <div class="case-body"><p>Wholesome Goods, a US DTC group running around $200M a year across a portfolio of brands, acquired my AI marketing agency, Avalanche AI, in 2025. The portfolio spans health, wellness, supplements, pets and adjacent consumer categories. I stayed on to run creative strategy and build the systems behind it across the portfolio.</p>
+    <p>I help manage a paid-media budget of roughly $2.5M a month, where creative is the main lever left on spend. I write angles, hooks, scripts and direct-response copy for portfolio brands, and I built the systems layer the creative runs on: research and angle mining, competitor teardowns at scale, compliance checking and brief generation, so more genuinely different concepts ship per month.</p></div>
+  <div class="stats"><div class="stat"><div class="v">~$200M / yr</div><div class="k">Portfolio revenue I manage creative on</div></div><div class="stat"><div class="v">~$2.5M / mo</div><div class="k">Paid-media budget my creative runs against</div></div><div class="stat"><div class="v">~$30M / yr</div><div class="k">Meta spend directed at run rate</div></div><div class="stat"><div class="v">Multi-brand</div><div class="k">Portfolio, not one account</div></div></div>
+  
+  
+  <div class="media"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/wholesome-goods-brands.jpg" alt="Wholesome Goods brand portfolio"><span class="tag">Portfolio</span></div><div class="cap">The Wholesome Goods brand portfolio. My agency was acquired into this group in 2025, and I run creative strategy and the systems behind it across the brands.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>VortexHaus: turbo jet dryer and blower</h3><span class="cat">Wholesome Goods portfolio</span></div>
+    <div class="role">Creative Strategist</div>
+  </div>
+  <div class="case-body"><p>A consumer-electronics brand in the Wholesome Goods portfolio (cordless dryer and blower for cars, trucks, workshops and yard work). Outside health, but the same direct-response system: angles mapped to awareness stage, objection-led concepts, and iterations built from what the data says won. Figures are Meta-reported via Triple Whale, 13 Oct 2025 to 12 Oct 2026.</p></div>
+  <div class="stats"><div class="stat"><div class="v">$292K</div><div class="k">Spend across these five videos</div></div><div class="stat"><div class="v">1.96-2.55&times;</div><div class="k">ROAS range at scale</div></div><div class="stat"><div class="v">2,400+</div><div class="k">Purchases from these five videos</div></div><div class="stat"><div class="v">Up to 52%</div><div class="k">Hook rate (3-second views / impressions)</div></div></div>
+  <div class="mech"><b>The pattern:</b> two of the five winners take the price objection head on instead of leaning on a discount, and both held above 2&times; ROAS on roughly $40K spend each.</div>
+  
+  <div class="media three"><div class="m"><div class="mwrap"><video src="assets/vortexhaus/vh-bogo-sale.mp4" poster="assets/vortexhaus/vh-bogo-sale.jpg" controls preload="none" playsinline></video><span class="tag">2.16&times; ROAS</span></div><div class="cap"><b>BOGO sale, Most Aware.</b> $131.7K spend &middot; 2.16&times; ROAS &middot; 1,056 purchases &middot; 52% hook rate.</div></div><div class="m"><div class="mwrap"><video src="assets/vortexhaus/vh-rating.mp4" poster="assets/vortexhaus/vh-rating.jpg" controls preload="none" playsinline></video><span class="tag">1.96&times; ROAS</span></div><div class="cap"><b>Ratings proof, Solution Aware.</b> $57.4K spend &middot; 1.96&times; ROAS &middot; 445 purchases &middot; 50% hook rate.</div></div><div class="m"><div class="mwrap"><video src="assets/vortexhaus/vh-skeptic-not-cheap.mp4" poster="assets/vortexhaus/vh-skeptic-not-cheap.jpg" controls preload="none" playsinline></video><span class="tag">2.10&times; ROAS</span></div><div class="cap"><b>Skeptic: &ldquo;it's not cheap&rdquo;.</b> $44.7K spend &middot; 2.10&times; ROAS &middot; 345 purchases.</div></div><div class="m"><div class="mwrap"><video src="assets/vortexhaus/vh-too-expensive.mp4" poster="assets/vortexhaus/vh-too-expensive.jpg" controls preload="none" playsinline></video><span class="tag">2.30&times; ROAS</span></div><div class="cap"><b>Price objection: &ldquo;too expensive&rdquo;.</b> $39.8K spend &middot; 2.30&times; ROAS &middot; 383 purchases.</div></div><div class="m"><div class="mwrap"><video src="assets/vortexhaus/vh-us-vs-them.mp4" poster="assets/vortexhaus/vh-us-vs-them.jpg" controls preload="none" playsinline></video><span class="tag">2.55&times; ROAS</span></div><div class="cap"><b>Us vs them, comparison.</b> $18.5K spend &middot; 2.55&times; ROAS &middot; 194 purchases.</div></div><div class="m"><div class="mwrap"><video src="assets/ugc/vortexhaus-60_WarehouseWorkerBreak_268days.mp4" poster="assets/ugc/vortexhaus-60_WarehouseWorkerBreak_268days.jpg" controls preload="none" playsinline></video><span class="tag">Observed run: 268 days</span></div><div class="cap">Warehouse worker break.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Copper Vitality: hand-hammered copper bottles</h3><span class="cat">HYLN Hub &middot; 6 markets</span></div>
+    <div class="role">Creative Strategist, end to end (from Aug 2026)</div>
+  </div>
+  <div class="case-body"><p>A Netherlands-run DTC brand selling copper water bottles in 6 markets. Under about $100 a day a campaign held 3 to 3.5 ROAS; above it, performance broke and nobody knew why. I ran the creative strategy. Media buying stayed with the founders.</p>
+    <p>The first 2 weeks were an audit, and most of what the account believed about itself was wrong: it spent $4,046 a month, not $10,000, and two angles had taken 72% of all spend ever. Then 14 research documents, a creative system (research, angle, concept, brief, 3 hooks), and 84 briefs in 8 weeks, 231 variations across 6 markets.</p></div>
+  <div class="stats"><div class="stat"><div class="v">&euro;20.71</div><div class="k">Cost per purchase, lowest campaign in the account</div></div><div class="stat"><div class="v">84</div><div class="k">Briefs in 8 weeks, 231 variations</div></div><div class="stat"><div class="v">2.88&times;</div><div class="k">ROAS, first video to take real spend</div></div></div>
+  <div class="mech"><b>The breakthrough:</b> the &ldquo;Burned Second Buyer&rdquo;, an avatar built from one Amazon review (&ldquo;had to return it because it was not 100% copper&rdquo;). Its campaign bought purchases at &euro;20.71, cheaper than every other campaign, the founders' mature winners included.</div>
+  
+  <div class="media three"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/copper-top-60d.jpg" alt="Copper Vitality top ads by spend"><span class="tag">Top ads &middot; 60 days</span></div><div class="cap">Top ads by spend, last 60 days (Atria).</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/copper-top-videos.jpg" alt="Copper Vitality top videos by ROAS"><span class="tag">Top videos by ROAS</span></div><div class="cap">Top video ads by ROAS: the iteration I briefed on the forge footage at 3.03&times; on top.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/copper-statics.jpg" alt="Copper Vitality statics"><span class="tag">Statics</span></div><div class="cap">Two statics I briefed, iterations of the account's two winners.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Ciriel: hot brush (haircare)</h3><span class="cat">HYLN Hub &middot; 1,030 sales in a week</span></div>
+    <div class="role">Creative strategy, briefs and testing (2026)</div>
+  </div>
+  <div class="case-body"><p>A hot brush brand selling in the Netherlands and the UK. The Dutch account had proven winners; the UK was spending more each week for a falling return, long-running ads were fatiguing and the pipeline of new concepts had dried up. I ran the creative strategy through a summer of weekly tests. The founder runs media buying and the stores.</p>
+    <p>What changed: one concept at a time, named so every result could be read; net-new concepts and iterations of winners on a fixed Tuesday and Friday launch cadence. When a UK price test hit a hard ceiling, a one-day US test on the same creative returned 27 sales on about &euro;700.</p></div>
+  <div class="stats"><div class="stat"><div class="v">1,030</div><div class="k">Sales in one week, a record</div></div><div class="stat"><div class="v">&euro;37</div><div class="k">Cost per sale that week (ceiling &euro;41)</div></div><div class="stat"><div class="v">2 &rarr; 4</div><div class="k">Markets (NL, UK, then US, Canada)</div></div><div class="stat"><div class="v">+1,023%</div><div class="k">UK purchase value, 60 days vs the 60 before</div></div></div>
+  
+  
+  <div class="media two"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/ciriel-week.jpg" alt="Ciriel record week"><span class="tag">Record week</span></div><div class="cap">14 to 20 Sep: 1,030 purchases on &euro;38.4K spend, &euro;56.1K purchase value, &euro;37.30 per purchase, 4.81% CTR.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/ciriel-60days.jpg" alt="Ciriel UK 60 vs 60 days"><span class="tag">UK &middot; 60 vs 60 days</span></div><div class="cap">The UK account's last 60 days against the 60 before: spend up 978%, purchase value up 1,023%, cost per purchase down 10.5%.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/ciriel-ads.jpg" alt="Ciriel best ads"><span class="tag">Best ads</span></div><div class="cap">Best ads July to September by ROAS: three statics at 2.65&times;, 2.58&times; and 2.51&times;, and a video at 2.43&times;.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/hyln/ciriel-scale.jpg" alt="Ciriel daily spend"><span class="tag">Scale</span></div><div class="cap">Daily spend on the UK campaign June to September, the US joining in late August: &euro;188,960 across the two.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Botan&eacute;: men's grooming</h3><span class="cat">Subscription</span></div>
+    <div class="role">Creative Strategist</div>
+  </div>
+  <div class="case-body"><p>A men's grooming DTC brand selling a papain depilatory. I run creative strategy on the account: the weekly brief pack, the copywriter handoff, and the reporting the briefs are decided from. The first thing I changed was not an ad, it was what the account was being judged on. Creative reporting now runs on hook rate and hold rate rather than first-order ROAS, because on a subscription with roughly four to six months of retention, a first order of about fifty dollars is the start of the customer, not the size of them.</p>
+    <p>The losses were concentrated in a small number of long-form videos, the worst a single 111-second animation, while the 25 to 35 second cuts were carrying the account.</p></div>
+  <div class="stats"><div class="stat"><div class="v">~$667K</div><div class="k">Meta spend on the account</div></div><div class="stat"><div class="v">~$52</div><div class="k">First order</div></div><div class="stat"><div class="v">4-6 mo</div><div class="k">Subscription retention</div></div><div class="stat"><div class="v">25-35s</div><div class="k">Length that carried it</div></div></div>
+  
+  
+  <div class="media three"><div class="m"><div class="mwrap"><video src="assets/v-botane-ugc.mp4" poster="assets/p-botane-ugc.jpg" controls preload="none" playsinline></video><span class="tag">UGC</span></div><div class="cap">Botan&eacute; UGC video ad.</div></div><div class="m"><div class="mwrap"><video src="assets/v-botane-longform.mp4" poster="assets/p-botane-longform.jpg" controls preload="none" playsinline></video><span class="tag">Long-form</span></div><div class="cap">Botan&eacute; long-form video ad.</div></div><div class="m"><div class="mwrap"><video src="assets/ugc/botane-60_LastTimeCreamBurned_234days.mp4" poster="assets/ugc/botane-60_LastTimeCreamBurned_234days.jpg" controls preload="none" playsinline></video><span class="tag">Observed run: 234 days</span></div><div class="cap">Last time cream burned.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Steady Ecom: funnel, creative and attribution</h3><span class="cat">Funnel &middot; $2M / yr</span></div>
+    <div class="role">Creative Strategist &amp; Funnel Builder</div>
+  </div>
+  <div class="case-body"><p>An online coaching business I scaled to $2M a year by owning the entire acquisition system: offer and angle strategy, direct-response creative, copywriting, email sequences, the webinar funnel and attribution as one loop. Because I owned the measurement as well as the creative, I could tell which ad actually drove registrations and revenue rather than which one was best at claiming credit in Ads Manager.</p></div>
+  <div class="stats"><div class="stat"><div class="v">$2M / yr</div><div class="k">Net revenue scaled to</div></div><div class="stat"><div class="v">Full-stack</div><div class="k">Creative + copy + email + funnel + attribution</div></div></div>
+  
+  
+  <div class="media two"><div class="m"><div class="mwrap"><img loading="lazy" src="assets/steady-ecom-funnel-1.jpg" alt="Steady Ecom funnel top"><span class="tag">Funnel &middot; 1</span></div><div class="cap">The funnel I built, top half: VSL hero, offer framing, founder credibility.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="assets/steady-ecom-funnel-2.jpg" alt="Steady Ecom funnel bottom"><span class="tag">Funnel &middot; 2</span></div><div class="cap">Lower half: proof and Trustpilot reviews, reasons to partner, community, and the application form.</div></div></div>
+</article>
+  <h3 class="subh">More brands I wrote angles, hooks and creator briefs for</h3>
+  <div class="minigrid"><div class="mini"><img loading="lazy" src="assets/hero-mushroom.jpg" alt="Human Pro creative"><div class="mini-b"><div class="t">Human Pro: mushroom essentials</div><p>An advertorial and listicle system built on one differentiator, extraction quality, plus UGC for everyday-use proof.</p><div class="creds"><span class=chip>962 days longest-running creative</span><span class=chip>920 ads run all-time</span></div></div></div><div class="mini"><img loading="lazy" src="assets/adlib/m961225957016756_zX9h5mNFZGU.jpeg" alt="Brite creative"><div class="mini-b"><div class="t">Brite: nootropic focus drink</div><p>A blunt thumb-stop hook, a comparison angle vs coffee and energy drinks, and borrowed credibility for a skeptical buyer.</p><div class="creds"><span class=chip>209 days longest-running creative</span><span class=chip>7,569 ads run all-time</span></div></div></div><div class="mini"><img loading="lazy" src="assets/hero-mens-health.jpg" alt="Men's sexual-health supplement creative"><div class="mini-b"><div class="t">Men's sexual-health supplement</div><p>A problem-aware, disarming system: a reverse-psychology video hook plus a character-led static, written around structure-and-function framing.</p><div class="creds"><span class=chip>30%+ hook rate target</span><span class=chip>1.5%+ CTR to advertorial</span></div></div></div><div class="mini"><img loading="lazy" src="assets/hero-first-period.jpg" alt="RedDrop creative"><div class="mini-b"><div class="t">RedDrop: first-period care</div><p>A parent-targeted empathy hook, product reassurance and a money-back guarantee, speaking to the mom who buys and the girl who uses it.</p><div class="creds"><span class=chip>383 days longest-running creative</span><span class=chip>3,154 ads run all-time</span></div></div></div><div class="mini"><img loading="lazy" src="assets/hero-shaker.jpg" alt="BOLDE shaker creative"><div class="mini-b"><div class="t">BOLDE Bottle: all-steel shaker</div><p>A benefits-forward static system paired with a review-led angle, where every callout answers an objection to paying more.</p><div class="creds"><span class=chip>389 days longest-running creative</span><span class=chip>5,592 ads run all-time</span></div></div></div><div class="mini"><img loading="lazy" src="assets/hero-period-pain.jpg" alt="Livia creative"><div class="mini-b"><div class="t">Livia: drug-free period pain device</div><p>A UGC and comparison system. The competitor is not another device, it is ibuprofen, so the ad beats the habit.</p><div class="creds"><span class=chip>30%+ hook rate target</span><span class=chip>1.5-2% CTR target</span></div></div></div><div class="mini"><img loading="lazy" src="assets/hero-quit-nicotine.jpg" alt="Quit-nicotine brand creative"><div class="mini-b"><div class="t">Quit-nicotine brand</div><p>Real-person testimonials styled as native social posts, with honest &ldquo;I thought it was a joke&rdquo; angles and compliant disclaimers.</p><div class="creds"><span class=chip>30-40% hook rate target</span><span class=chip>10%+ hold rate target</span></div></div></div><div class="mini"><img loading="lazy" src="assets/hero-watch.jpg" alt="Forge &amp; Foster creative"><div class="mini-b"><div class="t">Forge &amp; Foster: automatic watch</div><p>A product-hero and seasonal-promo system (BFCM, up to 40% off), pairing premium product visuals with clear offer framing.</p><div class="creds"><span class=chip>25-35% hook rate target</span><span class=chip>8-12% hold rate target</span></div></div></div><div class="mini"><img loading="lazy" src="assets/ugc/cosyhouse-01_BadSkinNightSweats_859days.jpg" alt="Cosy House UGC"><div class="mini-b"><div class="t">Cosy House</div><p>UGC angles on night sweats, hot sleepers and bamboo bedding, with long observed runs in the ad library.</p><div class="creds"><span class=chip>859 days longest observed run</span><span class=chip>Wholesome Goods portfolio</span></div></div></div></div>
+</section>
+
+<section id="agents">
+  <h2>AI agents, RAG and platforms</h2>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>AI CRM Agent</h3><span class="cat">AI agent</span></div>
+    <div class="role">Agent design &middot; build</div>
+  </div>
+  <div class="case-body"><p>I built an AI CRM agent for CloudCRM.AI that brings automation, data analysis and customer interaction into one place for sales, marketing and support. It covers lead scoring, personalized engagement, automated task management and real-time analytics, and it talks to users in natural language across channels.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">OpenAI API</span><span class="chip">LangChain</span><span class="chip">Python</span><span class="chip">Make.com</span><span class="chip">REST API</span><span class="chip">AI Agent Development</span><span class="chip">CRM</span></div>
+  <div class="media"><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/01-ai-crm-agent.webp" alt="CloudCRM.AI landing page"><div class="cap">CloudCRM.AI, the AI-powered CRM platform the agent was built for.</div></div></div>
+</article>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>Store support assistant for a 976-store supermarket chain</h3><span class="cat">RAG</span></div>
+    <div class="role">RAG &middot; customer service</div>
+  </div>
+  <div class="case-body"><p>For a leading Polish supermarket chain with 976 stores, I built an AI support solution on a trained language model. It automated responses to customer queries and complaints, and gave over 2,000 employees self-service access to knowledge spread across 300+ documents, while keeping answers inside brand guidelines.</p></div>
+  <div class="stats"><div class="stat"><div class="v">976</div><div class="k">Stores</div></div><div class="stat"><div class="v">2,000+</div><div class="k">Employees with self-service access</div></div><div class="stat"><div class="v">300+</div><div class="k">Documents in the knowledge base</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Pinecone</span><span class="chip">OpenAI API</span><span class="chip">Vector DB</span><span class="chip">Customer Service</span></div>
+  <div class="media"><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/15-elevating-autonomous-store-support-with-ai.webp" alt="AI assistant in a supermarket aisle"><div class="cap">Store support assistant concept visual.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Talent Management Platform with AI</h3><span class="cat">AI platform</span></div>
+    <div class="role">Backend &middot; AI features</div>
+  </div>
+  <div class="case-body"><p>I built a talent platform that compiles employee data into detailed profiles, gives managers a chat interface to look up competencies and career development data, and proposes training tailored to each person. It also maps employees to key areas so talent allocation follows the business.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">AWS</span><span class="chip">Generative AI</span></div>
+  <div class="media"><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/05-talent-management-platform-with-ai.webp" alt="Talent management dashboards"><div class="cap">Talent management platform concept visual.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI-powered transcription</h3><span class="cat">RAG</span></div>
+    <div class="role">Speech-to-text &middot; chatbot</div>
+  </div>
+  <div class="case-body"><p>I developed a transcription system that turns speech from audio into accurate text, then added chatbot functionality on top so admin and customer support staff can ask questions about what was said.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Python</span><span class="chip">Speech-to-Text</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Pinecone</span><span class="chip">OpenAI API</span></div>
+  
+</article>
+</section>
+
+<section id="automation">
+  <h2>n8n and Make automations</h2>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI sales call analyzer and insights dashboard</h3><span class="cat">Sales automation</span></div>
+    <div class="role">Automation &middot; data pipeline</div>
+  </div>
+  <div class="case-body"><p>I built a system that turns recorded sales or support calls into structured insights. Calls are transcribed with AssemblyAI, then OpenAI detects intent, objections, interest level and upsell potential. Results and full transcripts are stored in Supabase for search, dashboards and CRM integration, so sales and marketing see recurring customer themes without replaying long calls.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">AssemblyAI</span><span class="chip">OpenAI API</span><span class="chip">Supabase</span><span class="chip">CRM Automation</span></div>
+  <div class="media"><div class="m"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/18-n8n-ai-sales-call-analyzer-and-insights-da.webp"><source src="https://nexxai.world/assets/video/18-n8n-sales-call-analyzer.mp4" type="video/mp4"></video><div class="cap">Demo: the n8n sales call analyzer workflow.</div></div></div>
+</article>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI email automation with human approval</h3><span class="cat">Support automation</span></div>
+    <div class="role">Automation &middot; human in the loop</div>
+  </div>
+  <div class="case-body"><p>I built an email automation that drafts polished replies while keeping a person in control. OpenAI summarizes each incoming email, then writes a reply under 100 words in the brand's voice. Before anything is sent, a person approves or rejects it with one click. It reduced inbox triage time by more than half and kept tone consistent.</p></div>
+  <div class="stats"><div class="stat"><div class="v">50%+</div><div class="k">Less inbox triage time</div></div><div class="stat"><div class="v">&lt;100</div><div class="k">Words per drafted reply</div></div><div class="stat"><div class="v">1 click</div><div class="k">To approve or reject</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">OpenAI API</span><span class="chip">Gmail</span><span class="chip">Human approval</span></div>
+  <div class="media"><div class="m"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/25-n8n-ai-email-automation-with-human-approva.webp"><source src="https://nexxai.world/assets/video/25-n8n-email-automation-human-approval.mp4" type="video/mp4"></video><div class="cap">Demo: drafted reply waiting for approval in Gmail.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI email responder with calendar integration</h3><span class="cat">Inbox automation</span></div>
+    <div class="role">Automation &middot; Gmail &middot; Calendar</div>
+  </div>
+  <div class="case-body"><p>I built a workflow that turns a Gmail inbox into a smart assistant. Google Gemini classifies, tags and tracks incoming emails, the system drafts context-specific replies, and when a meeting is needed it creates a Google Calendar invite inside the thread. Every exchange is logged for reporting.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">Google Gemini</span><span class="chip">Gmail</span><span class="chip">Google Calendar</span><span class="chip">AI Agent Development</span></div>
+  <div class="media"><div class="m"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/27-n8n-ai-email-responder-with-calendar-integ.webp"><source src="https://nexxai.world/assets/video/27-n8n-email-responder-calendar.mp4" type="video/mp4"></video><div class="cap">Demo: the Gmail responder workflow with chat, vector store and data loader.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Order management and personalized email automation</h3><span class="cat">Ops automation</span></div>
+    <div class="role">Make.com &middot; automation</div>
+  </div>
+  <div class="case-body"><p>I built an automated order management system on Make.com for a retail client, cutting manual steps and errors in order processing. I also built personalized email automation that tailors email content to each recipient.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Make.com</span><span class="chip">OpenAI API</span><span class="chip">Python</span><span class="chip">REST API</span><span class="chip">CRM Automation</span></div>
+  
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI trend-based Instagram content generator</h3><span class="cat">Content automation</span></div>
+    <div class="role">Automation &middot; AI image generation</div>
+  </div>
+  <div class="case-body"><p>I built an n8n automation that tracks trending hashtags and reels on Instagram, analyzes what makes them perform, and generates new on-brand content. With RapidAPI and Replicate it creates original AI images and captions, then schedules and publishes directly to Instagram, with Telegram notifications on new posts. Setup takes under 30 minutes, after which it keeps producing fresh creative aligned with what is performing.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">RapidAPI</span><span class="chip">Replicate</span><span class="chip">Instagram</span><span class="chip">Telegram</span></div>
+  <div class="media"><div class="m"><div class="mwrap"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/28-n8n-ai-trend-based-instagram-content-gener.webp"><source src="https://nexxai.world/assets/video/28-n8n-trend-instagram-content-generator.mp4" type="video/mp4"></video></div><div class="cap">Demo: the trend-based Instagram content generator.</div></div></div>
+</article>
+</section>
+
+<section id="creative-ai">
+  <h2>AI ad creative machine</h2>
+  <p style="max-width:820px">I use current image, video and voice models, including Kling, Seedance, Gemini, Higgsfield, Flux, Nano Banana, HeyGen and ElevenLabs, inside pipelines that start from a brief and end with published creative.</p>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI product image variant generator</h3><span class="cat">Creative automation</span></div>
+    <div class="role">Automation &middot; AI image generation</div>
+  </div>
+  <div class="case-body"><p>I built a workflow that generates styled variants of a single product or model image. A new photo uploaded to Google Drive is paired with a plain-language prompt in Google Sheets. ChatGPT refines the request and Flux produces five distinct variants while preserving identity. Finished images land in timestamped Drive folders, with links written back to the Sheet.</p></div>
+  <div class="stats"><div class="stat"><div class="v">5</div><div class="k">Variants per image</div></div><div class="stat"><div class="v">Drive + Sheets</div><div class="k">Input and output</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">Flux</span><span class="chip">ChatGPT</span><span class="chip">Google Drive</span><span class="chip">Google Sheets</span></div>
+  <div class="media"><div class="m"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/21-n8n-ai-product-image-variant-generator.webp"><source src="https://nexxai.world/assets/video/21-n8n-product-image-variant-generator.mp4" type="video/mp4"></video><div class="cap">Demo: the product image variant workflow in n8n.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI product video generator</h3><span class="cat">Creative automation</span></div>
+    <div class="role">Automation &middot; AI video</div>
+  </div>
+  <div class="case-body"><p>I built an automation that turns product photos into ready-to-publish short videos. A static image plus a short prompt becomes a 6-second clip, the workflow writes SEO-friendly titles, uploads to YouTube and TikTok, and logs every link in Google Sheets. A scheduled trigger processes dozens of images in batches.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">AI Video Generation</span><span class="chip">YouTube</span><span class="chip">TikTok</span><span class="chip">Google Sheets</span></div>
+  <div class="media"><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/14-n8n-ai-product-video-generator.webp" alt="n8n product video generator workflow"><div class="cap">Product video generator workflow.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>n8n AI Instagram talking-head avatar auto-poster</h3><span class="cat">Avatar automation</span></div>
+    <div class="role">Automation &middot; avatar video</div>
+  </div>
+  <div class="case-body"><p>I built an end-to-end automation that turns one prompt into a ready-to-post Instagram Reel. ChatGPT or Claude writes the script, HeyGen renders a talking-head video with the founder's avatar and voice, a wait-and-check loop monitors the render and retries if needed, and the finished video is published with captions and hashtags. It runs daily on a schedule.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">HeyGen</span><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Blotato</span><span class="chip">Instagram</span></div>
+  <div class="media"><div class="m"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/29-n8n-ai-instagram-talking-head-avatar-auto.webp"><source src="https://nexxai.world/assets/video/29-n8n-instagram-talking-head-avatar.mp4" type="video/mp4"></video><div class="cap">Demo: content queue for the talking-head avatar auto-poster.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Social publishing and trend-based content</h3><span class="cat">Content automation</span></div>
+    <div class="role">Automation &middot; content pipelines</div>
+  </div>
+  <div class="case-body"><p>I designed a multiplatform publisher that uses Google Trends and Perplexity to spot breakout topics, has OpenAI write platform-specific posts, schedules them to LinkedIn, X and Facebook, logs performance in Google Sheets and sends Telegram updates. A second workflow tracks trending Instagram hashtags and reels, generates original images and captions with RapidAPI and Replicate, and publishes to Instagram.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">n8n</span><span class="chip">Perplexity</span><span class="chip">OpenAI API</span><span class="chip">Google Trends</span><span class="chip">Replicate</span><span class="chip">Telegram</span></div>
+  <div class="media"><div class="m"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/02-n8n-ai-multiplatform-social-media-publishe.webp"><source src="https://nexxai.world/assets/video/02-n8n-social-media-publisher.mp4" type="video/mp4"></video><div class="cap">Demo: the multiplatform social media publisher.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI product photography and character consistency</h3><span class="cat">AI creative</span></div>
+    <div class="role">Creative direction &middot; AI image and video</div>
+  </div>
+  <div class="case-body"><p>I built an AI fashion campaign with 99% identity consistency across scenes and outfits, generating studio and lifestyle shots from one reference image with Nano Banana. I also directed AI product photography for beverage, skincare, food and sportswear brands, and produced AI video ads for Meta, TikTok and YouTube, covering script, visuals, AI voiceover and pacing.</p></div>
+  <div class="stats"><div class="stat"><div class="v">99%</div><div class="k">Identity consistency, fashion campaign</div></div><div class="stat"><div class="v">80%</div><div class="k">Lower photo production cost, beverage and skincare</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Nano Banana</span><span class="chip">Flux</span><span class="chip">Higgsfield</span><span class="chip">ElevenLabs</span><span class="chip">Kling</span><span class="chip">Seedance</span></div>
+  <div class="media two"><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/11-ai-character-consistency-and-fashion-photo.webp" alt="AI fashion shots with consistent identity"><div class="cap">Same identity across scenes, from one reference image.</div></div><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/22-ai-video-ads-for-meta-tiktok-and-youtube-c.webp" alt="AI video ad frame"><div class="cap">Frame from an AI video ad for social campaigns.</div></div></div>
+</article>
+
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>AI video ads for Meta, TikTok and YouTube</h3><span class="cat">AI video ads</span></div>
+    <div class="role">Creative direction &middot; AI video</div>
+  </div>
+  <div class="case-body"><p>I produce AI video ads for Facebook, Instagram, TikTok and YouTube end to end: script, visuals, AI voiceover and motion pacing for social-first distribution. For an energy bar brand I turned a client storyboard and static product images into realistic lifestyle and product motion shots, edited, color-corrected and formatted for vertical and horizontal placements. The reported result on the social video ads was a 3x engagement rate and 70% faster turnaround than traditional video editing.</p></div>
+  <div class="stats"><div class="stat"><div class="v">3x</div><div class="k">Engagement rate, AI video ads</div></div><div class="stat"><div class="v">70%</div><div class="k">Faster turnaround vs traditional editing</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Kling</span><span class="chip">Seedance</span><span class="chip">Higgsfield</span><span class="chip">ElevenLabs</span><span class="chip">AI voiceover</span></div>
+  <div class="media two"><div class="m"><div class="mwrap"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/22-ai-video-ads-for-meta-tiktok-and-youtube-c.webp"><source src="https://nexxai.world/assets/video/22-ai-video-ads-meta-tiktok-youtube.mp4" type="video/mp4"></video></div><div class="cap">Demo: AI video ad for social campaigns.</div></div><div class="m"><div class="mwrap"><video controls preload="none" playsinline poster="https://nexxai.world/assets/img/work/20-ai-video-ad-for-energy-bars-brand-from-ima.webp"><source src="https://nexxai.world/assets/video/20-ai-video-ad-energy-bars-1.mp4" type="video/mp4"></video></div><div class="cap">Demo: energy bar ad built from static product images.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Talking character animation for social campaigns</h3><span class="cat">AI character video</span></div>
+    <div class="role">Creative direction &middot; AI video</div>
+  </div>
+  <div class="case-body"><p>I developed a fully animated talking chimp character with natural expression, lip-sync and cinematic lighting, handling the full pipeline from concept and voice design to AI generation and post-production. It was built for social media campaigns, delivered in 48 hours with over 90% accuracy in mouth-sync and emotion matching, without traditional animation costs.</p></div>
+  <div class="stats"><div class="stat"><div class="v">48 hours</div><div class="k">From concept to delivery</div></div><div class="stat"><div class="v">90%+</div><div class="k">Mouth-sync and emotion accuracy</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">AI Video Generation</span><span class="chip">Lip-sync</span><span class="chip">ElevenLabs</span><span class="chip">Creative Direction</span></div>
+  <div class="media"><div class="m"><div class="mwrap"><video controls preload="none" playsinline poster="assets/ai-talking-character.jpg"><source src="https://nexxai.world/assets/video/06-talking-chimp.mp4" type="video/mp4"></video></div><div class="cap">Demo: talking chimp character animation.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI-presented fitness video series</h3><span class="cat">AI avatar video</span></div>
+    <div class="role">AI avatar &middot; video production</div>
+  </div>
+  <div class="case-body"><p>I produced a full AI-presented YouTube video series for a fitness brand combining human-like AI avatars with real workout footage, health visuals and voiceovers. It replaced traditional filming, cutting production time by 85% and letting the brand publish consistent weekly content with a studio look.</p></div>
+  <div class="stats"><div class="stat"><div class="v">85%</div><div class="k">Less production time</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">HeyGen</span><span class="chip">ElevenLabs</span><span class="chip">AI Avatars</span></div>
+  <div class="media"><div class="m"><div class="mwrap"><video controls preload="none" playsinline poster="assets/ai-fitness-avatar-series.jpg"><source src="assets/ai-fitness-avatar-series.mp4" type="video/mp4"></video></div><div class="cap">Demo: AI-presented fitness video series.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI product photography across categories</h3><span class="cat">AI creative</span></div>
+    <div class="role">Creative direction &middot; AI image</div>
+  </div>
+  <div class="case-body"><p>I directed AI photography campaigns for jewelry, food, sportswear, beverage and skincare brands: photoreal product and lifestyle shots for Meta and TikTok ads, e-commerce galleries and packaging. Reported results include 3x engagement on the restaurant food campaign, 80% lower photo production cost on beverage and skincare, and 85% less production time and cost on sportswear.</p></div>
+  <div class="stats"><div class="stat"><div class="v">3x</div><div class="k">Engagement, food campaign</div></div><div class="stat"><div class="v">80%</div><div class="k">Lower photo cost, beverage and skincare</div></div><div class="stat"><div class="v">85%</div><div class="k">Less production time, sportswear</div></div></div>
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Flux</span><span class="chip">Nano Banana</span><span class="chip">ComfyUI</span><span class="chip">Photoshop</span></div>
+  <div class="media three"><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/04-ai-jewelry-photography-and-video-generatio.webp" alt="AI jewelry photography"></div><div class="cap">Luxury jewelry: product on hand and in natural light.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/08-ai-food-photography-and-creative-direction.webp" alt="AI food photography"></div><div class="cap">Restaurant campaign: cinematic hero shots for Meta and TikTok ads.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/09-ai-sportwear-photography-and-athletic-bran.webp" alt="AI sportswear photography"></div><div class="cap">Sportswear: athletes in motion for Meta Ads and lookbooks.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/12-ai-beverage-photography-and-product-visual.webp" alt="AI beverage photography"></div><div class="cap">Beverage brands: cinematic bottle shots and lifestyle imagery.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/24-ai-skincare-and-beauty-product-campaign.webp" alt="AI skincare photography"></div><div class="cap">Skincare and beauty: editorial cosmetic photography without a shoot.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/11-ai-character-consistency-and-fashion-photo.webp" alt="AI fashion photography"></div><div class="cap">Fashion: 99% identity consistency from one reference image.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI voice customer service and video translation</h3><span class="cat">Voice AI</span></div>
+    <div class="role">Voice agents &middot; localization</div>
+  </div>
+  <div class="case-body"><p>I worked on an AI voice customer service system that answers customer inquiries quickly, cuts wait times and lets human agents focus on complex cases. I also translated videos while keeping the original speaker's voice, using speech recognition, translation and voice synthesis so multilingual audiences get a natural viewing experience.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Speech Recognition</span><span class="chip">Voice Synthesis</span><span class="chip">ElevenLabs</span><span class="chip">Translation</span><span class="chip">NLP</span></div>
+  <div class="media two"><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/34-ai-voice-customer-service.webp" alt="AI voice customer service"></div><div class="cap">AI voice customer service concept.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/32-ai-video-translation-with-retaining-the-or.webp" alt="AI video translation"></div><div class="cap">Video translation that keeps the original voice.</div></div></div>
+</article>
+</section>
+
+<section id="data">
+  <h2>Data, dashboards and agentic workflows</h2>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>Lumeo ads lab and daily scorecards</h3><span class="cat">Reporting</span></div>
+    <div class="role">Data pipeline &middot; dashboard</div>
+  </div>
+  <div class="case-body"><p>I built the Lumeo ads lab, a lab notebook for the ad account: every concept tested, what won, how long it lasted and what to test next. A GitHub Action rebuilds the data every day from the scorecards. The daily scorecards pull Meta spend, revenue, purchases, impressions, 3-second views and thruplays per ad through Make scenarios, and let anyone pick a day, week, month or custom range.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Python</span><span class="chip">Make</span><span class="chip">GitHub Actions</span><span class="chip">Meta Ads data</span><span class="chip">JavaScript</span><span class="chip">GitHub Pages</span></div>
+  
+</article>
+  <div class="links"><a href="https://kalajar2000.github.io/lumeo-ads-lab-log/" target="_blank" rel="noopener">Open the Lumeo ads lab &rarr;</a><a href="https://kalajar2000.github.io/lumeo-scorecards/" target="_blank" rel="noopener">Open the Lumeo scorecards &rarr;</a></div>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Interactive presentation engine</h3><span class="cat">Claude skill &middot; 3D engine</span></div>
+    <div class="role">Claude skill &middot; creative engineering</div>
+  </div>
+  <div class="case-body"><p>I built a Claude skill and a small 3D engine that turn any topic into a presentation you move through one beat at a time. Each chapter is a 3D world, shader cuts join the worlds, the camera keeps moving, the sound is made in code, and every claim on screen carries its source. The public repo includes a full example.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Claude</span><span class="chip">JavaScript</span><span class="chip">WebGL shaders</span><span class="chip">Claude skill</span></div>
+  
+</article>
+  <div class="links"><a href="https://github.com/Kalajar2000/real-last-boring-slide" target="_blank" rel="noopener">See the repo &rarr;</a></div>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Claude Code skills and scheduled agents</h3><span class="cat">Agentic workflows</span></div>
+    <div class="role">Claude Code &middot; MCP &middot; automation</div>
+  </div>
+  <div class="case-body"><p>I work in Claude Code every day and package repeatable work as skills: market research, angle building, brief writing, ad QC and reporting. For the sea moss account I built a weekly brief-status picker and a creative hub that reads angle performance from Triple Whale exports. Scheduled agent runs and Make scenarios keep reports and dashboards fresh without manual pulls.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">Claude Code</span><span class="chip">Claude skills</span><span class="chip">MCP</span><span class="chip">Make</span><span class="chip">Triple Whale</span><span class="chip">GitHub Actions</span></div>
+  
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>ELECTIVA AI: student FAQ and prompt assistant</h3><span class="cat">Education AI</span></div>
+    <div class="role">Web app &middot; Gemini API</div>
+  </div>
+  <div class="case-body"><p>For my AI elective I built a web app where students search frequent questions first, see answers from classmates, and use a Gemini-powered assistant that turns their problem, stack and previous attempts into a precise prompt. Contacting the professor is the last resort.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">JavaScript</span><span class="chip">Gemini API</span><span class="chip">Firebase</span></div>
+  
+</article>
+
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI planner for marketing campaigns</h3><span class="cat">Marketing AI</span></div>
+    <div class="role">AI planning &middot; recommendations</div>
+  </div>
+  <div class="case-body"><p>I built an AI-powered planner for marketing campaigns that analyzes data, generates insights and gives personalized recommendations for campaign strategy, so planning starts from the numbers instead of a blank page.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">OpenAI API</span><span class="chip">Data Analysis</span><span class="chip">Marketing Automation</span></div>
+  <div class="media"><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/23-ai-planner-for-marketing-campaigns.webp" alt="AI planner for marketing campaigns"></div><div class="cap">AI marketing campaign planner.</div></div></div>
+</article>
+</section>
+
+<section id="enterprise">
+  <h2>Enterprise AI adoption, consulting and teaching</h2>
+  <article class="case flag">
+  <div class="case-head">
+    <div class="case-top"><h3>AI adoption for 500+ people</h3><span class="cat">Enterprise AI</span></div>
+    <div class="role">AI transformation</div>
+  </div>
+  <div class="case-body"><p>I ran enterprise AI adoption for 500+ people across client marketing and commercial departments. Clients include Johnson &amp; Johnson, Novartis, LGT Bank, Orange and the Government of Catalonia.</p></div>
+  <div class="stats"><div class="stat"><div class="v">500+</div><div class="k">People trained and onboarded to AI</div></div><div class="stat"><div class="v">5</div><div class="k">Enterprise and public-sector clients named</div></div></div>
+  
+  
+  
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Legal and finance compliance assistant</h3><span class="cat">Compliance AI</span></div>
+    <div class="role">AI consulting &middot; document automation</div>
+  </div>
+  <div class="case-body"><p>For a $2.8 billion international auditing and consulting firm operating in 90 countries, I worked on AI for document management. The solution automated data collection from Excel, PDF and Word for reconciliation, created customized circularization letters, and cut repetitive work and errors, with an innovation process that brought departments in to find AI use cases.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">OpenAI API</span><span class="chip">RAG</span><span class="chip">Data Extraction</span></div>
+  <div class="media"><div class="m"><img loading="lazy" src="https://nexxai.world/assets/img/work/07-legal-and-finance-compliance-executive-pow.webp" alt="Compliance automation visual"><div class="cap">Compliance document automation project visual.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>Hands-free sales prep for a global beer company</h3><span class="cat">PoC &middot; prototyping</span></div>
+    <div class="role">AI consulting &middot; RAG prototype</div>
+  </div>
+  <div class="case-body"><p>For a global beer company (around $9 billion in revenue, present in 150 countries), I worked on a proof of concept for the sales reps. They spend the workday in the car, and static written material is impossible to use while driving, so the concept gave them hands-free access to customer preparation before visits.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Pinecone</span><span class="chip">Voice</span><span class="chip">Prototyping</span></div>
+  <div class="media"><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/17-beer-company-poc-and-prototyping.webp" alt="Beer company PoC visual"></div><div class="cap">Beer company proof of concept.</div></div></div>
+</article>
+  <article class="case">
+  <div class="case-head">
+    <div class="case-top"><h3>AI workshops, keynotes and university courses</h3><span class="cat">Workshops &amp; courses</span></div>
+    <div class="role">Teaching &middot; AI consulting</div>
+  </div>
+  <div class="case-body"><p>I designed an AI for Banking deep-dive workshop, ran an AI workshop for 180 Degrees Consulting, gave a keynote on AI use cases for the French Chamber of Commerce, and developed and taught a university continuing-education course, "Inteligencia Artificial para el Profesional del Siglo 21". I also worked on a proof of concept for a global beer company whose sales reps needed hands-free access to customer prep while driving.</p></div>
+  
+  
+  <div class="creds" style="margin:4px 26px 20px"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">RAG</span><span class="chip">Prompt Engineering</span><span class="chip">Employee Training</span></div>
+  
+</article>
+
+  <div class="media three"><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/16-french-chamber-of-commerce-ai-use-cases.webp" alt="French Chamber of Commerce keynote"></div><div class="cap">Keynote on AI use cases for the French Chamber of Commerce.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/38-ai-for-banking-deep-dive-workshop.webp" alt="AI for Banking workshop"></div><div class="cap">AI for Banking deep-dive workshop.</div></div><div class="m"><div class="mwrap"><img loading="lazy" src="https://nexxai.world/assets/img/work/37-artificial-intelligence-for-professionals.webp" alt="University AI course"></div><div class="cap">University course: Inteligencia Artificial para el Profesional del Siglo 21.</div></div></div>
+</section>
+
+<section id="stack">
+  <h2>Stack</h2>
+  <div class="stackgrid"><div class="sg"><h4>AI models and APIs</h4><div class="creds"><span class="chip">Claude</span><span class="chip">OpenAI / GPT</span><span class="chip">Gemini</span><span class="chip">Azure OpenAI</span><span class="chip">Perplexity</span><span class="chip">AssemblyAI</span></div></div><div class="sg"><h4>Agents and build tools</h4><div class="creds"><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">Pinecone</span><span class="chip">Copilot Studio</span></div></div><div class="sg"><h4>Automation</h4><div class="creds"><span class="chip">n8n</span><span class="chip">Make</span><span class="chip">Zapier</span><span class="chip">GitHub Actions</span><span class="chip">Airtable</span></div></div><div class="sg"><h4>Code and data</h4><div class="creds"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Supabase</span><span class="chip">Firebase</span><span class="chip">Docker</span></div></div><div class="sg"><h4>AI creative</h4><div class="creds"><span class="chip">Kling</span><span class="chip">Seedance</span><span class="chip">Higgsfield</span><span class="chip">HeyGen</span><span class="chip">ElevenLabs</span><span class="chip">Flux</span><span class="chip">Nano Banana</span></div></div><div class="sg"><h4>DTC and growth</h4><div class="creds"><span class="chip">Meta Ads Manager</span><span class="chip">Shopify</span><span class="chip">Triple Whale</span><span class="chip">Atria</span><span class="chip">GemPages</span><span class="chip">GoHighLevel</span><span class="chip">Google Analytics</span></div></div><div class="sg"><h4>Cloud and governance</h4><div class="creds"><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">GCP</span><span class="chip">GDPR &amp; EU AI Act governance</span></div></div></div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div class="item"><div class="lab">NexxAI</div><div class="hl">Founder &amp; Head of Creative Strategy and AI Transformation</div><p>AI transformation and enterprise AI adoption for client marketing and commercial departments, alongside creative strategy.</p></div>
+    <div class="item"><div class="lab">Avalanche AI &middot; 2023-2025</div><div class="hl">Founder</div><p>Built and scaled an AI marketing agency serving 20+ DTC and consumer brands. Acquired by Wholesome Goods in 2025.</p></div>
+    <div class="item"><div class="lab">Amspensan</div><div class="hl">Director of IT &amp; AI / AI Architect</div><p>Platform and data architecture for a US higher-education experiential-learning product, including the tracking, analytics and attribution layer. FERPA and HIPAA aware.</p></div>
+    <div class="item"><div class="lab">HYLN Hub &middot; 2024-2026</div><div class="hl">COO &amp; Strategy / Tech Director</div><p>Growth and delivery across creative, funnel, CRM and attribution: 3.8x ROAS and MRR grown from under 2K to 20K+ USD a month.</p></div>
+    <div class="item"><div class="lab">BlueSoft &middot; 2024-2025</div><div class="hl">Gen AI Specialist, Spanish market</div><p>Key account management and delivery of GenAI solutions for clients.</p></div>
+    <div class="item"><div class="lab">Education</div><div class="hl">ESADE &middot; MSc Innovation &amp; Entrepreneurship</div><p>Barcelona.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cta">
+    <h3>Want to see what I'd automate or build first?</h3>
+    <p>Send me the workflow that eats the most hours in your week, or the creative bottleneck slowing down your testing. I'll come back with the AI system I'd build for it and how I'd measure it.</p>
+    <a class="btn" href="mailto:santiago@nexxai.world?subject=AI%20systems%20for%20our%20brand">Email me: santiago@nexxai.world</a>
+    <a class="btn" href="tel:+34603352552">Call: +34 603 352 552</a>
+    <ul class="contact-list">
+      <li><b>Santiago Correal</b></li>
+      <li style="color:#9aa3ae">Barcelona (CET) &middot; US-friendly overlap</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">
+  <div>Santiago Correal Mantilla &middot; AI Engineer &amp; AI Expert &middot; DTC Creative Strategy</div>
+  <div style="margin-top:6px">Figures are taken from the accounts and projects named. Brand names are withheld where the engagement was under NDA and can be confirmed on a call.</div>
+</footer>
+</body>
+</html>
