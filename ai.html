@@ -285,6 +285,30 @@ nav.jump a:hover{border-color:var(--accent);color:var(--accent);background:#fff}
 .links a{font-size:13.5px;font-weight:650;text-decoration:none;border:1px solid #cfe9e3;background:var(--accent-soft);border-radius:10px;padding:8px 14px}
 .case video{background:#0f1115}
 @media(max-width:600px){.cta{padding:26px 20px}.cta .btn + .btn{margin-left:0;margin-top:10px}}
+
+/* v3: agentic team + technical stack */
+.agenticwrap{margin-top:26px}
+.agentic{border:1px solid #cfe9e3;border-radius:20px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.agentic-head{padding:26px 28px 18px}
+.agentic-head h2{margin:0 0 10px}
+.agentic-head p{margin:0;max-width:860px;font-size:16.5px}
+.agentic-banner{margin:0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.agentic-banner img{display:block;width:100%;height:auto}
+.agentic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:var(--soft)}
+.agentic-grid .ag{padding:20px 22px;border-right:1px solid var(--line)}
+.agentic-grid .ag:last-child{border-right:none}
+.agentic-grid h4{margin:0 0 6px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.agentic-grid p{margin:0;font-size:14px;line-height:1.55}
+@media(max-width:960px){.agentic-grid{grid-template-columns:1fr 1fr}.agentic-grid .ag:nth-child(2){border-right:none}.agentic-grid .ag:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.agentic-head{padding:22px 18px 16px}.agentic-grid{grid-template-columns:1fr}.agentic-grid .ag{border-right:none;border-bottom:1px solid var(--line)}.agentic-grid .ag:last-child{border-bottom:none}}
+.stacklead{margin:-6px 0 18px;max-width:820px}
+.stackrows{border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.stackrows .sr{display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:start;padding:18px 22px;border-bottom:1px solid var(--line)}
+.stackrows .sr:last-child{border-bottom:none}
+.stackrows .sr:nth-child(even){background:#fcfcfd}
+.stackrows h4{margin:4px 0 0;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.stackrows .creds{margin-top:0}
+@media(max-width:760px){.stackrows .sr{grid-template-columns:1fr;gap:10px;padding:16px 18px}}
 </style>
 </head>
 <body>
@@ -332,9 +356,31 @@ nav.jump a:hover{border-color:var(--accent);color:var(--accent);background:#fff}
   </div>
 </div>
 
+<section id="agentic" class="agenticwrap">
+  <div class="wrap">
+  <div class="agentic">
+    <div class="agentic-head">
+      <div class="peyebrow">Agentic OS &middot; running in production every day</div>
+      <h2>My Agentic Team</h2>
+      <p>I built and operate my own multi-agent operating system. 15 specialized autonomous agents run my daily operations across sales, inbox triage, creative strategy, finances, admin, WhatsApp, research and ops, and I stay the human in the loop on every decision that matters.</p>
+    </div>
+    <figure class="agentic-banner">
+      <img loading="lazy" src="assets/agentic-team.jpg" width="1280" height="720" alt="My agentic team: 15 specialized AI agents rendered as 3D vinyl figures">
+    </figure>
+    <div class="agentic-grid">
+      <div class="ag"><h4>15 specialized agents</h4><p>Each agent owns one lane, from sales follow-ups and inbox triage to creative strategy, finances, admin, WhatsApp, research and ops. I assign the work, review the output and make the final call.</p></div>
+      <div class="ag"><h4>Claude and Virgil</h4><p>I orchestrate the team alongside Claude, using Claude Code with custom skills and MCP integrations, and Virgil, my executive and accountability assistant.</p></div>
+      <div class="ag"><h4>Obsidian Master Brain</h4><p>My Obsidian vault works as the shared memory: a structured markdown knowledge graph with SOPs, context files and durable memory, synced across the workflows the agents run.</p></div>
+      <div class="ag"><h4>Slack with approvals</h4><p>Dedicated private area channels, structured task threads and automated daily pulses keep everything visible. Anything that goes out waits for my human-in-the-loop approval.</p></div>
+    </div>
+  </div>
+  </div>
+</section>
+
 <nav class="jump"><div class="wrap">
   <a href="#logos">Companies</a>
   <a href="#exit">Exit &amp; press</a>
+  <a href="#agentic">Agentic OS</a>
   <a href="#build">What I build</a>
   <a href="#creative">Creative strategy</a>
   <a href="#agents">Agents &amp; RAG</a>
@@ -832,8 +878,9 @@ nav.jump a:hover{border-color:var(--accent);color:var(--accent);background:#fff}
 </section>
 
 <section id="stack">
-  <h2>Stack</h2>
-  <div class="stackgrid"><div class="sg"><h4>AI models and APIs</h4><div class="creds"><span class="chip">Claude</span><span class="chip">OpenAI / GPT</span><span class="chip">Gemini</span><span class="chip">Azure OpenAI</span><span class="chip">Perplexity</span><span class="chip">AssemblyAI</span></div></div><div class="sg"><h4>Agents and build tools</h4><div class="creds"><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">Pinecone</span><span class="chip">Copilot Studio</span></div></div><div class="sg"><h4>Automation</h4><div class="creds"><span class="chip">n8n</span><span class="chip">Make</span><span class="chip">Zapier</span><span class="chip">GitHub Actions</span><span class="chip">Airtable</span></div></div><div class="sg"><h4>Code and data</h4><div class="creds"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Supabase</span><span class="chip">Firebase</span><span class="chip">Docker</span></div></div><div class="sg"><h4>AI creative</h4><div class="creds"><span class="chip">Kling</span><span class="chip">Seedance</span><span class="chip">Higgsfield</span><span class="chip">HeyGen</span><span class="chip">ElevenLabs</span><span class="chip">Flux</span><span class="chip">Nano Banana</span></div></div><div class="sg"><h4>DTC and growth</h4><div class="creds"><span class="chip">Meta Ads Manager</span><span class="chip">Shopify</span><span class="chip">Triple Whale</span><span class="chip">Atria</span><span class="chip">GemPages</span><span class="chip">GoHighLevel</span><span class="chip">Google Analytics</span></div></div><div class="sg"><h4>Cloud and governance</h4><div class="creds"><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">GCP</span><span class="chip">GDPR &amp; EU AI Act governance</span></div></div></div>
+  <h2>Technical Stack &amp; Frameworks</h2>
+  <p class="stacklead">The languages, models, infrastructure, automation and creative tools I build and ship with, including the engineering stack behind NexxAI.</p>
+  <div class="stackrows"><div class="sr"><h4>Languages &amp; Full-Stack</h4><div class="creds"><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Django</span><span class="chip">NestJS</span><span class="chip">Express</span><span class="chip">.NET Core</span><span class="chip">Spring Boot</span><span class="chip">Laravel</span><span class="chip">Ruby on Rails</span><span class="chip">GoLang</span><span class="chip">Vue.js</span><span class="chip">Angular</span><span class="chip">Tailwind CSS</span><span class="chip">Bootstrap</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Flutter</span><span class="chip">React Native</span><span class="chip">Swift</span><span class="chip">Kotlin</span></div></div><div class="sr"><h4>AI, LLMs &amp; Agent Frameworks</h4><div class="creds"><span class="chip">Claude Code</span><span class="chip">MCP (Model Context Protocol)</span><span class="chip">OpenAI API</span><span class="chip">Anthropic Claude API</span><span class="chip">Gemini API</span><span class="chip">LangChain</span><span class="chip">LlamaIndex</span><span class="chip">PyTorch</span><span class="chip">Hugging Face</span><span class="chip">RAG Pipelines</span><span class="chip">Function Calling / Tool Use</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">OpenCV</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Azure OpenAI</span><span class="chip">Perplexity</span><span class="chip">Mistral</span><span class="chip">DeepSeek</span><span class="chip">Ollama</span><span class="chip">Copilot Studio</span></div></div><div class="sr"><h4>Data, Vector &amp; Cloud Infra</h4><div class="creds"><span class="chip">PostgreSQL</span><span class="chip">Supabase</span><span class="chip">Pinecone</span><span class="chip">Firebase</span><span class="chip">Docker</span><span class="chip">AWS</span><span class="chip">GitHub Actions</span><span class="chip">REST / Webhooks</span><span class="chip">MongoDB</span><span class="chip">MySQL</span><span class="chip">Microsoft SQL</span><span class="chip">Redis</span><span class="chip">DynamoDB</span><span class="chip">Azure</span><span class="chip">Google Cloud</span><span class="chip">Kubernetes</span><span class="chip">Git</span><span class="chip">CI/CD</span><span class="chip">GraphQL</span><span class="chip">Postman</span><span class="chip">Swagger</span><span class="chip">OAuth 2.0</span></div></div><div class="sr"><h4>Automation &amp; Orchestration</h4><div class="creds"><span class="chip">n8n</span><span class="chip">Make.com</span><span class="chip">Slack API</span><span class="chip">Obsidian Knowledge Vaults</span><span class="chip">Multi-Agent Orchestration</span><span class="chip">Human-in-the-Loop Approvals</span><span class="chip">Zapier</span><span class="chip">Power Automate</span><span class="chip">Airtable</span><span class="chip">Notion</span><span class="chip">HubSpot</span><span class="chip">Microsoft 365</span></div></div><div class="sr"><h4>AI Creative &amp; Voice Stack (Current Dec 2026)</h4><div class="creds"><span class="chip">Kling 4.5</span><span class="chip">Seedance 2.6</span><span class="chip">Gemini Omni 1.2</span><span class="chip">Higgsfield</span><span class="chip">HeyGen</span><span class="chip">ElevenLabs</span><span class="chip">AssemblyAI</span><span class="chip">Flux</span><span class="chip">Nano Banana</span><span class="chip">ComfyUI</span></div></div><div class="sr"><h4>DTC &amp; Growth Systems</h4><div class="creds"><span class="chip">Meta Ads API</span><span class="chip">Shopify</span><span class="chip">Klaviyo</span><span class="chip">Attribution &amp; Daily P&amp;L Dashboards</span><span class="chip">Triple Whale</span><span class="chip">Atria</span><span class="chip">GemPages</span><span class="chip">GoHighLevel</span><span class="chip">Google Analytics</span><span class="chip">Stripe</span></div></div><div class="sr"><h4>Governance</h4><div class="creds"><span class="chip">GDPR &amp; EU AI Act governance</span></div></div></div>
 </section>
 
 <section id="experience">
